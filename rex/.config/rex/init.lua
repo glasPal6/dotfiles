@@ -10,3 +10,20 @@ require("plugins.switch")
 require("plugins.outputs")
 
 -- External
+
+-- Restart apps
+-- Claude done automatically
+
+-- Nvim
+rex.set("resume.trust.nvim", { command = { "nvim" }, detect = true })
+-- rex.set("resume.trust.nvim", {
+-- 	command = { "nvim", rex.match.any },
+-- 	flags = {
+-- 		["-u"] = { "keep", values = 1 },
+-- 		["-R"] = "keep",
+-- 		["-p"] = "drop",
+-- 		["-c"] = { "refuse", values = 1 },
+-- 		["--cmd"] = { "refuse", values = 1 },
+-- 	},
+-- 	detect = true,
+-- })
