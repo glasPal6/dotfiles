@@ -15,7 +15,7 @@ require("plugins.outputs")
 -- Claude done automatically
 
 -- Nvim
-rex.set("resume.trust.nvim", { command = { "nvim" }, detect = true })
+rex.set("resume.trust.nvim", { command = { "nvim", rex.match.any }, detect = true })
 -- rex.set("resume.trust.nvim", {
 -- 	command = { "nvim", rex.match.any },
 -- 	flags = {
