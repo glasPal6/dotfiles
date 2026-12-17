@@ -42,11 +42,6 @@
   "feedbackDrafts": "off",
   "spinnerTipsEnabled": false,
   "advisorModel": "opus",
-  "timeFormat": "24-hour",
-  "theme": "auto",
-  "editorMode": "normal",
-  "autoCompactEnabled": true,
-  "idleCompaction": true,
   "pluginConfigs": {
     "ponytail@ponytail": {
       "options": {
@@ -54,5 +49,10 @@
         "sendNames": true
       }
     }
-  }
+  },
+  "timeFormat": "24-hour",
+  "theme": "auto",
+  "editorMode": "normal",
+  "autoCompactEnabled": true,
+  "idleCompaction": true
 }
